@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet"href="pass.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Password <span> Generator</span></h1>
+        <div id="display">
+            <input type="text" id="password"placeholder="Password">
+            <img src="https://cdn-icons-png.flaticon.com/512/4837/4837299.png" onclick="copyPassword()" width="30"height="30"><br><br>
+        </div>
+        <button onclick="createPassword()"><img src="data:image/webp;base64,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" alt="">Generate Password</button>
+    </div>
+    <script>
+        const passwordBox= document.getElementById("password");
+        const length=12;
+        const upperCase="ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+        const lowerCase="abcdefghijklmnopqrstuvwxyz";
+        const number="0123456789";
+        const symbol="!@#$%^&*";
+        const allChars=upperCase+lowerCase+number+symbol;
+
+        function createPassword(){
+            let password="";
+            password+=upperCase[Math.floor(Math.random()*upperCase.length)];
+            password+=lowerCase[Math.floor(Math.random()*lowerCase.length)];
+            password+=number[Math.floor(Math.random()*number.length)];
+            password+=symbol[Math.floor(Math.random()*symbol.length)];
+
+
+            while(length>password.length){
+            password+=allChars[Math.floor(Math.random()*allChars.length)];
+
+
+            }
+            passwordBox.value=password;
+
+        }
+        function copyPassword(){
+            passwordBox.select();
+            document.execCommand("copy");
+        }
+    </script>
+    
+</body>
+</html>
